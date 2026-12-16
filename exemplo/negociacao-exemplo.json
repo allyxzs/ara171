@@ -1,0 +1,75 @@
+{
+  "parte_a": "Lia (freelancer)",
+  "parte_b": "Cliente",
+  "interesses": [
+    {
+      "nome": "preço justo",
+      "peso_a": 9,
+      "peso_b": 8
+    },
+    {
+      "nome": "prazo folgado",
+      "peso_a": 8,
+      "peso_b": 3
+    },
+    {
+      "nome": "entrega rápida",
+      "peso_a": 2,
+      "peso_b": 9
+    },
+    {
+      "nome": "pagamento adiantado",
+      "peso_a": 7,
+      "peso_b": 2
+    },
+    {
+      "nome": "suporte pós-entrega",
+      "peso_a": 3,
+      "peso_b": 7
+    }
+  ],
+  "opcoes": [
+    {
+      "nome": "preço cheio, prazo curto",
+      "atendimento": {
+        "preço justo": 1,
+        "prazo folgado": 0.2,
+        "entrega rápida": 1,
+        "pagamento adiantado": 0.5,
+        "suporte pós-entrega": 0.4
+      }
+    },
+    {
+      "nome": "desconto com adiantamento e prazo folgado",
+      "atendimento": {
+        "preço justo": 0.7,
+        "prazo folgado": 1,
+        "entrega rápida": 0.4,
+        "pagamento adiantado": 1,
+        "suporte pós-entrega": 0.8
+      }
+    },
+    {
+      "nome": "escopo enxuto, entrega em 2 fases",
+      "atendimento": {
+        "preço justo": 0.8,
+        "prazo folgado": 0.7,
+        "entrega rápida": 0.7,
+        "pagamento adiantado": 0.6,
+        "suporte pós-entrega": 0.6
+      }
+    }
+  ],
+  "preco": {
+    "minimo_vendedor": 4000,
+    "maximo_comprador": 5500,
+    "proposta": 4800
+  },
+  "concessoes": {
+    "inicio_a": 6000,
+    "inicio_b": 3500,
+    "rodadas": 4,
+    "ritmo_a": 0.18,
+    "ritmo_b": 0.22
+  }
+}
