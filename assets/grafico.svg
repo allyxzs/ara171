@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+<rect width="760" height="380" rx="24" fill="#04140a"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#ecfccb">ARA 171 · Negociação Básica</text>
+<text x="36" y="80" font-family="sans-serif" font-size="15" fill="#a3e635">índice ganha-ganha das opções da demo (0–100)</text>
+<text x="36" y="116" font-family="sans-serif" font-size="15" fill="#d9f99d">desconto com adiantamento e prazo…</text>
+<rect x="36" y="126" width="560" height="24" rx="12" fill="#122b18"/>
+<rect x="36" y="126" width="398" height="24" rx="12" fill="#a3e635"/>
+<text x="612" y="145" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f7fee7">71</text>
+<text x="36" y="188" font-family="sans-serif" font-size="15" fill="#d9f99d">escopo enxuto, entrega em 2 fases</text>
+<rect x="36" y="198" width="560" height="24" rx="12" fill="#122b18"/>
+<rect x="36" y="198" width="392" height="24" rx="12" fill="#a3e635"/>
+<text x="612" y="217" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f7fee7">70</text>
+<text x="36" y="260" font-family="sans-serif" font-size="15" fill="#d9f99d">preço cheio, prazo curto</text>
+<rect x="36" y="270" width="560" height="24" rx="12" fill="#122b18"/>
+<rect x="36" y="270" width="347" height="24" rx="12" fill="#a3e635"/>
+<text x="612" y="289" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f7fee7">62</text>
+<text x="36" y="352" font-family="sans-serif" font-size="14" fill="#84cc16">zona de acordo de preço: 4000–5500 · proposta 4800</text>
+</svg>
