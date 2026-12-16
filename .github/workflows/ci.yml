@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara171
+          ./bin/ara171 --version
+          node --test tests/*.test.ts
+      - name: Demo, exemplo e gráfico determinístico
+        run: |
+          ./bin/ara171 demo
+          ./bin/ara171 simular exemplo/negociacao-exemplo.json
+          ./bin/ara171 grafico /tmp/ara171-grafico.svg
+          diff assets/grafico.svg /tmp/ara171-grafico.svg
